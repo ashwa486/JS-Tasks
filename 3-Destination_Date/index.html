@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination Date</title>
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="./script.js"></script>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Start</th>
+            <th>End</th>
+            <th>Days</th>
+        </tr>
+        <tr>
+            <td>Tirunelveli</td>
+            <td>Madurai</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Madurai</td>
+            <td>Tirunelveli</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Madurai</td>
+            <td>Trichy</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Trichy</td>
+            <td>Chennai</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>Madurai</td>
+            <td>Coimbatore</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>Coimbatore</td>
+            <td>Chennai</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>Madurai</td>
+            <td>Salem</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>Salem</td>
+            <td>Bangalore</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Chennai</td>
+            <td>Bangalore</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Bangalore</td>
+            <td>Mumbai</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>Chennai</td>
+            <td>Mumbai</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Coimbatore</td>
+            <td>Bangalore</td>
+            <td>3</td>
+        </tr>
+    </table>
+    <div class="input">
+        <label for="start">Start : </label>
+        <select name="start" id="start">
+            <option value="Tirunelveli">Tirunelveli</option>
+            <option value="Madurai">Madurai</option>
+            <option value="Trichy">Trichy</option>
+            <option value="Coimbatore">Coimbatore</option>
+            <option value="Salem">Salem</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Bangalore">Bangalore</option>
+        </select>
+        <label for="end">End : </label>
+        <select name="end" id="end">
+            <option value="Madurai">Madurai</option>
+            <option value="Tirunelveli">Tirunelveli</option>
+            <option value="Trichy">Trichy</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Coimbatore">Coimbatore</option>
+            <option value="Salem">Salem</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Mumbai">Mumbai </option>
+        </select>
+        <label for="date">Start Date : </label>
+        <input type="text" id="date" readonly>
+    </div>
+    <div class="btn">
+        <button>Calculate</button>
+    </div>
+    <div class="result">
+    </div>
+</body>
+</html>

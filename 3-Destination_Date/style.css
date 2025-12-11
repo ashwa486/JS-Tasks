@@ -1,0 +1,28 @@
+
+table {
+    border-collapse: collapse;
+    display: flex;
+    justify-content: center;
+}
+
+th, td {
+    border: 1px solid black;
+    text-align: center;
+    padding: 10px;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+#start, #end{
+    text-align: center;
+}
+.btn,.result {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}

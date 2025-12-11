@@ -1,0 +1,13 @@
+body{
+    display: flex;
+}
+.lable{
+    padding-top: 20px;
+}
+.btn{
+    margin-top: 20px;
+    margin-left: 90px;
+}
+.hidden{
+    display: none;
+}
